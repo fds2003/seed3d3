@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#090B10"/>
+  <circle cx="220" cy="120" r="260" fill="#38BDF8" fill-opacity="0.12"/>
+  <circle cx="980" cy="500" r="280" fill="#818CF8" fill-opacity="0.14"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#10141D" stroke="#1E293B" stroke-width="2"/>
+  <rect x="88" y="96" width="290" height="36" rx="18" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <text x="112" y="120" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="16" font-weight="600">UNOFFICIAL COMPANION • SEED3D 3.0</text>
+  <text x="88" y="210" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="60" font-weight="800">Seed3D 3.0 (seed3d3)</text>
+  <text x="88" y="275" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="30" font-weight="500">Multi-View Image to 3D Model &amp; 3D Director AI Toolkit</text>
+  <rect x="88" y="340" width="230" height="58" rx="12" fill="#38BDF8"/>
+  <text x="118" y="377" fill="#090B10" font-family="system-ui, sans-serif" font-size="20" font-weight="700">6-View Grid Splitter</text>
+  <rect x="338" y="340" width="250" height="58" rx="12" fill="#171D29" stroke="#334155"/>
+  <text x="366" y="377" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="600">3D Director Prompts</text>
+  <rect x="608" y="340" width="220" height="58" rx="12" fill="#171D29" stroke="#334155"/>
+  <text x="640" y="377" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="600">GLB 3D Showcase</text>
+  <g transform="translate(910, 150)">
+    <path d="M100 10L185 59V157L100 206L15 157V59L100 10Z" fill="#0F172A" stroke="#38BDF8" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M100 108L185 59M100 108L15 59M100 108V206" stroke="#818CF8" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="100" cy="108" r="10" fill="#F8FAFC"/>
+  </g>
+  <text x="88" y="530" fill="#64748B" font-family="system-ui, sans-serif" font-size="20">https://seed3d3.com — 100% Client-Side • Free • No Sign-up</text>
+</svg>
